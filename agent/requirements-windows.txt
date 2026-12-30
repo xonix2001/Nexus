@@ -1,0 +1,5 @@
+-r requirements.txt
+psutil==5.9.6
+pystray==0.19.5
+pywin32==306
+qrcode==8.2

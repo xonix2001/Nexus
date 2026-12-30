@@ -1,0 +1,44 @@
+Nexus 非商业使用许可 1.0
+Nexus Noncommercial License 1.0
+
+Copyright (c) Nexus Contributors
+
+一、适用范围
+
+本许可适用于本项目中权利人有权许可的原创代码、文档与资源（下称“本软件”）。
+第三方材料依其各自的许可使用。第三方名称与商标权利归各自权利人所有。
+
+二、许可
+
+在遵守本许可的条件下，权利人授予任何取得本软件的人一项全球性、免费、
+非独占的许可，允许出于非商业目的使用、运行、自行部署、学习、复制和修改
+本软件，包括个人自用与非商业研究。允许按第四条非商业分享原版或修改版。
+
+三、禁止商业使用
+
+未经相关权利人另行书面授权，不得将本软件的全部或实质性部分、其修改版
+或基于它的衍生作品，用于直接或间接获取商业利益的活动。禁止的情形包括但
+不限于销售、收费分发、出租、付费托管、提供收费 API 或订阅服务、广告变现、
+作为商业产品或服务的组成部分、用于企业营利业务的内部生产，以及为客户提供
+基于本软件的有偿部署、开发或运维。无论是否修改、改名或单独对本软件收费，
+上述限制均适用。个人为非商业自用自行支付基础设施或第三方模型费用不构成商用。
+
+四、分享与署名
+
+分享源码、二进制或修改版时，须随附本许可，保留已有的版权、许可与第三方声明，
+清楚标明所作修改，并对所分享的本软件及其修改部分继续适用本许可。不得移除
+非商业限制，或暗示原作者为修改版提供背书。
+
+五、权利与责任
+
+未明确授予的权利均由权利人保留。本许可不限制法律规定无需授权即可行使的权利。
+违反本许可时，授予违规者的许可自动终止。在适用法律允许的范围内，本软件按现状
+提供，不附带任何明示或默示担保。权利人不对使用或无法使用本软件造成的损失负责。
+
+English summary (the Chinese terms above govern)
+Personal and other noncommercial use, self-hosting, modification and free
+noncommercial sharing under these terms are permitted. Keep all notices and
+mark changes. Commercial use, including sales, monetized hosting, paid API
+access, commercial integration and internal use for profit, requires separate
+written permission. Third-party components retain their own licenses.
+Provided as is without warranty to the extent permitted by law.
